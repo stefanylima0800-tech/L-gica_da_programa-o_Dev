@@ -1,2 +1,22 @@
 # L-gica_da_programa-o_Dev
 Conteúdo - Curso de Lógica e programação
+IJCPM - Riomar Kennedy 
+
+# COMANDOS INICIAIS DO GIT 
+
+## CLONAR 
+git clone
+<!-- Para colar o caminho do repositorio 
+utilize [SHIFT] + [INSERT] -->
+
+## PRIMEIRA CONEXÃO DO USUARIO DO REPOSITORIO
+git config --global user.email "stefanylima0800@gmail.com"
+git config --global user.nome "Stefany Lima"
+
+<!-- É importante estar conectado no github para
+o sistema permitir atualização-->
+
+## ROTINA PARA ATUALIZAR O REPOSITORIO
+git add .
+git commit -m "nome da atualização"
+git push
