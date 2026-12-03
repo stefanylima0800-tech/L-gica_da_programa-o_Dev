@@ -20,3 +20,20 @@ o sistema permitir atualização-->
 git add .
 git commit -m "nome da atualização"
 git push
+
+## ROTINA PARA ATUALIZAR O LOCAL (DOWNLOAD)
+git pull origin main 
+
+## USO DO BRANCH
+git branch 
+<!-- listar as branch(ramos da arvore principal) -->
+
+git switch -c nomenovabranch
+<!-- criar uma nova branch -->
+
+git switch nomedabranch
+<!-- para mudar de branch -->
+
+git push-u origin nomedabranch
+<!-- sempre na primeira vez, depois
+so use o git push -->

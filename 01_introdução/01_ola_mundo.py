@@ -1,0 +1,7 @@
+print("ola mundo")
+print("Aqui é a Stefany")
+print("Estou aprendendo Python")
+print("E estou adorando!")
+print("="*40)
+print("SENAC/IJCPM")
+print("="*40)
