@@ -1,0 +1,6 @@
+print("=" * 40)
+print("Nome da empresa: Inovathi")
+print("Segmento de atuação: Analista de Sistemas")
+print("Cidade: Fortaleza")
+print("Telefone: (85) 99698-2317")
+print("=" * 40)

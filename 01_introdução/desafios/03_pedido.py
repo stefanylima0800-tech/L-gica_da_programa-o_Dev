@@ -1,0 +1,8 @@
+print("PROCESSAMENTO DE PEDIDO")
+print("1. Receber pedido")
+print("2. Separar produto do estoque")
+print("3. Conferir pedido de todas os salgadinhos e docinhos")
+print("4. Entregar produto revisado e conferido para o cliente")
+print("5. Receber pagamento do cliente")
+print("6. Emitir nota fiscal do pedido")
+print("7. Agradecer o cliente e finalizar o pedido")

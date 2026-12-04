@@ -1,0 +1,5 @@
+print("CÁLCULO DE ÁREA")
+print("Largura: 12 metros")
+print("Comprimento: 25 metros")
+print("Área do terreno: ", 12 * 25, "metros quadrados") 
+print("Obrigado por utilizar nosso sistema de cálculo de área!")

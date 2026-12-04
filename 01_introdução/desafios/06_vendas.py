@@ -1,0 +1,5 @@
+print("RELATÓRIO DE VENDAS")
+print("Total de vendas de mouses: R$", 4 * 50)
+print("Total de vendas de teclados: R$", 2 * 80)   
+print("Total geral de vendas: R$", (4 * 50) + (2 * 80))
+print("Obrigado por utilizar nosso sistema de vendas!")
