@@ -1,5 +1,6 @@
 # Solicite as informações do funcionário.
 # Exiba a ficha organizada.
+
 nome = input("Digite o nome do funcionário: ")
 salario = float(input("Digite o salário do funcionário: "))
 print(f"Nome: {nome}")
