@@ -7,5 +7,4 @@ print("Multiplicação:", a * b)
 print("Divisão:", a / b)
 print("Divisão por piso:", a // b)
 print("Resto:", a % b)
-print("Potência:", a ** b)
-
+print("Potência:", a ** 
